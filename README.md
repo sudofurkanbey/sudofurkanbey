@@ -2,23 +2,25 @@
 <h3 align="center">Founder of <a href="https://voidkinstudio.com" target="_blank">Voidkin Studio</a> | Mobile & AI Developer</h3>
 
 <p align="center">
-  <!-- Voidkin Studio Butonu -->
+  <!-- Voidkin Studio Butonu (İkonlu) -->
   <a href="https://voidkinstudio.com" target="_blank">
-    <img src="https://img.shields.io/badge/Visit_Voidkin_Studio-111111?style=for-the-badge&logo=web&logoColor=white" alt="Voidkin Studio">
+    <img src="https://img.shields.io/badge/🌐_Visit_Voidkin_Studio-111111?style=for-the-badge" alt="Voidkin Studio">
   </a>
 </p>
 
 <br>
 
-<div align="center">
-  <!-- GitHub İstatistik Kartın (Otomatik olarak senin projelerini hesaplar) -->
-  <img src="https://github-readme-stats.vercel.app/api?username=sudofurkanbey&show_icons=true&theme=radium&hide_border=true" alt="GitHub Stats" />
-  <br><br>
-  <!-- En Çok Kullandığın Diller (Otomatik hesaplar) -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudofurkanbey&layout=compact&theme=radium&hide_border=true" alt="Top Languages" />
-</div>
+<h3 align="center">🛠️ Technologies & Tools</h3>
+<p align="center">
+  <!-- Yazılım Dilleri & Araçlar İkonları (Bozulmaz Statik İkonlar) -->
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/AI_&_LLMs-FF9900?style=for-the-badge&logo=openai&logoColor=white" alt="AI">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
 
-<br>
+<br><br>
 
 <p align="center">
    <b>Profile Visitors</b><br>

@@ -1,29 +1,38 @@
-<h1 align="center">Hi there, I'm Furkan! 👋</h1>
-<h3 align="center">Founder of <a href="https://voidkinstudio.com" target="_blank">Voidkin Studio</a> | Mobile & AI Developer</h3>
+# Furkan Murat Çam
 
-<p align="center">
-  <!-- Voidkin Studio Butonu (İkonlu) -->
-  <a href="https://voidkinstudio.com" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Visit_Voidkin_Studio-111111?style=for-the-badge" alt="Voidkin Studio">
-  </a>
-</p>
+**Software & Systems Engineer** — Mobile (Flutter & Kotlin), Modern Web (Next.js), AI Agents, and Native Linux Tooling (C11/Qt6).
 
-<br>
+I build fast, production-grade software with obsessive attention to architecture, security, and clean UI/UX — from low-level packet handling and hardware controllers to consumer mobile apps and autonomous AI workflows.
 
-<h3 align="center">🛠️ Technologies & Tools</h3>
-<p align="center">
-  <!-- Yazılım Dilleri & Araçlar İkonları (Bozulmaz Statik İkonlar) -->
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/AI_&_LLMs-FF9900?style=for-the-badge&logo=openai&logoColor=white" alt="AI">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-</p>
+- **Portfolio:** [voidkinstudio.com](https://voidkinstudio.com)
+- **Availability:** Open for global freelance & contract engineering
+- **Contact:** `SENIN_MAILIN@domain.com`
 
-<br><br>
+---
 
-<p align="center">
-   <b>Profile Visitors</b><br>
-   <!-- Ziyaretçi Sayacı (Teme olarak moebooru seçildi, daha tatlı anime karakterleri) -->
-   <img src="https://count.getloli.com/get/@sudofurkanbey?theme=moebooru" alt="Profile Views">
-</p>
+### Selected Open-Source Work
+
+| Project | Stack | What it solves |
+| :--- | :--- | :--- |
+| **[aether-browser](https://github.com/sudofurkanbey/aether-browser)** | `Kotlin` `Android` `Networking` | Privacy-first Android browser featuring 100% on-device DPI packet fragmentation, RFC 8484 DoH, zero-permission media capture, and an AES-256-GCM encrypted vault. Zero remote servers. |
+| **[dualsense-controller](https://github.com/sudofurkanbey/dualsense-controller)** | `C11` `Qt6` `QML` `Linux` | Native Linux hardware manager for DualSense & DualSense Edge controllers built in C11/Qt6 — zero Electron bloat. |
+| **[KaelAgent](https://github.com/sudofurkanbey/KaelAgent)** | `Python` `LLMs` `CLI` | Autonomous terminal agent that builds, diagnoses, and fixes Flutter apps automatically. |
+
+---
+
+### Shipped Production Apps (Google Play)
+
+Built and shipped end-to-end (architecture, UI/UX, AI backend, and store deployment) under **Voidkin Studio**:
+- **Vera AI** — Multi-model cognitive assistant with local memory controls and voice workflows
+- **DripScore** — AI outfit & style analysis app
+- **Lunora** — AI-powered astrology & tarot platform
+- **VapeFree** — Habit reduction & puff tracking utility
+
+---
+
+### Core Stack
+
+- **Mobile:** Flutter (Dart), Native Android (Kotlin), Firebase, REST/WebSockets
+- **Web & UI:** Next.js, React, TypeScript, Tailwind CSS, Micro-interactions & Design Systems
+- **AI & Automation:** Autonomous Agents, LLM Pipelines, Python, Custom CRM & Outreach Automation
+- **Systems & Low-Level:** C11, Qt6/QML, Linux Tooling, Networking & Cryptography

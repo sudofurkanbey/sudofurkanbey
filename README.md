@@ -6,7 +6,7 @@ I build fast, production-grade software with obsessive attention to architecture
 
 - **Portfolio:** [voidkinstudio.com](https://voidkinstudio.com)
 - **Availability:** Open for global freelance & contract engineering
-- **Contact:** `SENIN_MAILIN@domain.com`
+- **Contact:** furkan@voidkinstudio.com
 
 ---
 
